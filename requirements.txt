@@ -1,0 +1,13 @@
+# Core
+numpy
+pandas
+matplotlib
+networkx
+scikit-learn
+
+# Deep learning
+torch
+torch-geometric
+
+# Optional hyperparameter tuning
+optuna
